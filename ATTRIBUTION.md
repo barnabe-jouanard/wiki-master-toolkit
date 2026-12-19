@@ -16,4 +16,4 @@ The author's [10 October 2026 README update](https://github.com/qkerman/WikiMast
 
 No general redistribution license was found in the upstream repository. We do not represent the project as MIT- or GPL-licensed. The author's permission does not grant rights in unrelated third-party code, artwork or WikiMasters assets, and does not replace browser-store requirements.
 
-Support for this independent release belongs in [the Toolkit issue tracker](https://github.com/Clascheurduturfu/wiki-master-toolkit/issues).
+Support for this independent release belongs in [the Toolkit issue tracker](https://github.com/barnabe-jouanard/wiki-master-toolkit/issues).

@@ -44,7 +44,7 @@ Wiki Master Toolkit est un fork indépendant de WikiMastersTools-kzfamily, cré�
 
 Cette version ajoute notamment le cache permanent, la synchronisation locale, le suivi d’enchères, les outils de défausse et une interface réorganisée. Elle n’est pas affiliée à WikiMasters et ne constitue pas une publication officielle du projet d’origine.
 
-Code du fork et support : https://github.com/Clascheurduturfu/wiki-master-toolkit
+Code du fork et support : https://github.com/barnabe-jouanard/wiki-master-toolkit
 
 ## Assets
 
@@ -65,7 +65,7 @@ Identifiant : hngfekfnalckbmibfghffahkfhbhbpeh
 
 Tableau de bord : https://chrome.google.com/webstore/devconsole/c6132970-394c-4221-9808-cb019c476a97/hngfekfnalckbmibfghffahkfhbhbpeh/edit
 
-Politique publique : https://github.com/Clascheurduturfu/wiki-master-toolkit/blob/codex/wiki-master-toolkit-1.0/PRIVACY.md
+Politique publique : https://github.com/barnabe-jouanard/wiki-master-toolkit/blob/codex/wiki-master-toolkit-1.0/PRIVACY.md
 
 Réglages de distribution conservés : sans frais, public, toutes les régions. Ce choix décrit une éventuelle publication future ; le produit reste en brouillon.
 

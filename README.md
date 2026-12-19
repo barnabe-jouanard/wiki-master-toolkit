@@ -8,7 +8,7 @@
 
 Fork indépendant de [WikiMastersTools-kzfamily](https://github.com/qkerman/WikiMastersTools-kzfamily), créé par **qkerman / la kzfamily**. Le Toolkit reprend leurs outils et ajoute une interface unifiée, un cache permanent des prix, la synchronisation locale et les adaptations pour Atlas. Il n’est pas affilié à WikiMasters.
 
-[Installer](#installation) · [Premiers pas](#premiers-pas) · [Synchroniser](#synchronisation-entre-ordinateurs) · [Confidentialité](PRIVACY.md) · [Signaler un problème](https://github.com/Clascheurduturfu/wiki-master-toolkit/issues)
+[Installer](#installation) · [Premiers pas](#premiers-pas) · [Synchroniser](#synchronisation-entre-ordinateurs) · [Confidentialité](PRIVACY.md) · [Signaler un problème](https://github.com/barnabe-jouanard/wiki-master-toolkit/issues)
 
 ## Les outils
 
@@ -34,10 +34,10 @@ Ces captures présentent **des données d’exemple**.
 
 Pour **Chrome sur Windows ou macOS** :
 
-1. Télécharger le [ZIP Toolkit](https://github.com/Clascheurduturfu/wiki-master-toolkit/archive/refs/heads/toolkit.zip) et le décompresser, ou cloner le dépôt :
+1. Télécharger le [ZIP Toolkit](https://github.com/barnabe-jouanard/wiki-master-toolkit/archive/refs/heads/toolkit.zip) et le décompresser, ou cloner le dépôt :
 
    ```sh
-   git clone --branch toolkit https://github.com/Clascheurduturfu/wiki-master-toolkit.git
+   git clone --branch toolkit https://github.com/barnabe-jouanard/wiki-master-toolkit.git
    ```
 
 2. Ouvrir `chrome://extensions/` et activer **Mode développeur**.
@@ -96,7 +96,7 @@ Consulter la [politique complète](PRIVACY.md) pour les services contactés, les
 
 ## Contribuer et obtenir de l’aide
 
-Ouvrir une [issue](https://github.com/Clascheurduturfu/wiki-master-toolkit/issues) avec la version affichée, le navigateur, les étapes et le résultat attendu. Retirer cookies, jetons et identifiants des captures et journaux partagés.
+Ouvrir une [issue](https://github.com/barnabe-jouanard/wiki-master-toolkit/issues) avec la version affichée, le navigateur, les étapes et le résultat attendu. Retirer cookies, jetons et identifiants des captures et journaux partagés.
 
 Aucune compilation n’est nécessaire. Avec **Node.js 22 ou plus récent**, les tests existants se lancent depuis la racine :
 

@@ -32,7 +32,7 @@ Non pour la version 1.0.1 RC1 : le chargeur Turnstile de la version 1.0 a été 
 
 ## Politique de confidentialité
 
-Politique publique du fork : https://github.com/Clascheurduturfu/wiki-master-toolkit/blob/toolkit/PRIVACY.md . La même politique est fournie dans privacy-policy.html. Ne pas utiliser la politique de l’auteur d’origine comme si elle était celle du nouveau développeur.
+Politique publique du fork : https://github.com/barnabe-jouanard/wiki-master-toolkit/blob/toolkit/PRIVACY.md . La même politique est fournie dans privacy-policy.html. Ne pas utiliser la politique de l’auteur d’origine comme si elle était celle du nouveau développeur.
 
 ## Instructions de test proposées
 
